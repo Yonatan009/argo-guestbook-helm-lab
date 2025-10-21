@@ -1,0 +1,28 @@
+# VCS & IDE
+.git
+.gitignore
+.vscode
+.idea
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pytest_cache/
+.venv/
+env/
+venv/
+
+# OS / misc
+.DS_Store
+*.log
+
+# Build output
+dist/
+build/
+
+# Helm chart (לא צריך בזמן build של האפליקציה)
+guestbook/
+helm/
+

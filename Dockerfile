@@ -1,0 +1,17 @@
+FROM python:3.12-slim
+
+WORKDIR /app
+
+COPY app/requirements.txt /app/
+
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY app/ /app/
+
+# Optional but recommended: non-root user
+RUN useradd -m appuser
+USER appuser
+
+ENV PORT=8080
+EXPOSE 8080
+CMD ["python", "app.py"]

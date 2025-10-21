@@ -1,0 +1,6 @@
+apiVersion: v2
+name: guestbook
+description: Simple Flask guestbook demo
+type: application
+version: 0.1.0
+appVersion: "1.1.0"
